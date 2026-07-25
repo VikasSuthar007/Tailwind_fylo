@@ -18,3 +18,8 @@
   --background-image-curvy-dark: url("../images/bg-curvy-dark-mode.svg");
   --background-image-curvy-light: url("../images/bg-curvy-light-mode.svg");
 }
+
+.ficon:hover {
+  filter: invert(53%) sepia(68%) saturate(434%) hue-rotate(121deg)
+    brightness(101%) contrast(94%);
+}
