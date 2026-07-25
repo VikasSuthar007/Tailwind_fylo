@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" class="dark" />
+    <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link
@@ -9,6 +9,18 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="Styles/output.css" />
+    <script>
+      if (
+        localStorage.getItem("color-theme") === "dark" ||
+        (!("color-theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        document.documentElement.classList.add("dark");
+      } else {
+        document.documentElement.classList.remove("dark");
+      }
+    </script>
+    <script src="home.js" defer></script>
   </head>
   <body class="dark:bg-black dark:text-white">
     <!-- Header-->
@@ -17,6 +29,7 @@
       <div
         class="bg-logo-light dark:bg-logo-dark bg-no-repeat w-48 h-20 mx-auto md:mx-0 md:absolute top-10 left-10"
       ></div>
+
       <!-- Dynamic Logo end-->
 
       <!-- menu -->
